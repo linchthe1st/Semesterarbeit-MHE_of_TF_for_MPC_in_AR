@@ -1,0 +1,17 @@
+create-pages:
+  pages:
+    # The folder that contains the files to be exposed at the Page URL
+    publish: public
+  rules:
+    # This ensures that only pushes to the default branch will trigger
+    # a pages deploy
+    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
+  # Functions that should be executed before the build script is run
+  script:
+    - mkdir -p public
+    - git archive --format=zip --prefix=latex-template/ -o
+      public/latex-template.zip HEAD
+    - "echo \"<html><body><h1>LaTeX Template</h1><p><a
+      href='latex-template.zip'>Download latest template
+      (zip)</a></p><p>Version: $CI_COMMIT_SHORT_SHA</p></body></html>\" >
+      public/index.html"

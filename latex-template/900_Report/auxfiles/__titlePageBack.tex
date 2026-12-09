@@ -1,0 +1,71 @@
+% This is an automatically configured file, please do not change it!
+
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay, inner sep = 0]
+
+  \pgfmathsetmacro{\titlePageWidth}{21 cm - \titlePageLeftMargin - \titlePageRightMargin}
+
+
+  \node[anchor = north west, text width = \titlePageWidth, align = left]
+    at ([yshift = -5 cm, xshift = \titlePageLeftMargin] current page.north west)
+    {{\fontfamily{phv}\selectfont%
+      \large\textbf{\declarationTitle}\normalsize\\[8 pt]
+      %
+      \declarationText\\[20 pt]
+      Garching bei München, \thesisDateDE \hspace{3 cm} \hrulefill \quad (\thesisAuthor)
+    }};
+  
+  \node[anchor = north west, text width = \titlePageWidth, align = left]
+	at ([yshift = -9 cm, xshift = \titlePageLeftMargin] current page.north west)
+	{{\fontfamily{phv}\selectfont%
+		\large\textbf{\voluntaryDeclarationTitle}\normalsize\\[8 pt]
+	}};
+
+  \draw[ultra thick] %
+    ([yshift = -10 cm, xshift = \titlePageLeftMargin] current page.north west)
+    rectangle +(5 mm, -5 mm);
+  \node[anchor = north west, text width = \titlePageWidth - 7 mm, align = left]
+    at ([yshift = -10 cm, xshift = \titlePageLeftMargin + 7 mm] current page.north west)
+    {{\fontfamily{phv}\selectfont%
+     \voluntaryDeclarationI\\[20 pt]
+    }};
+
+  \draw[ultra thick] %
+	([yshift = -11.5 cm, xshift = \titlePageLeftMargin] current page.north west)
+	rectangle +(5 mm, -5 mm);
+  \node[anchor = north west, text width = \titlePageWidth - 7 mm, align = left]
+	at ([yshift = -11.5 cm, xshift = \titlePageLeftMargin + 7 mm] current page.north west)
+	{{\fontfamily{phv}\selectfont%
+	  \voluntaryDeclarationII
+	}};
+  \node[anchor = north west, text width = \titlePageWidth , align = left]
+	at ([yshift = -13.5 cm, xshift = \titlePageLeftMargin] current page.north west)
+	{{\fontfamily{phv}\selectfont%
+		Garching bei München, \thesisDateDE \hspace{3 cm} \hrulefill \quad (\thesisAuthor)%
+	}};
+  
+
+	\node[anchor = north west, text width = \titlePageWidth, align = left]
+		at ([yshift = -15 cm, xshift = \titlePageLeftMargin] current page.north west)
+		{{\fontfamily{phv}\selectfont%
+			\large\textbf{\declarationAITitle}\normalsize\\[8 pt]
+			%
+			\declarationAIToolsI \\
+			\textit{\aiToolsUsed} \\[10 pt]
+			\declarationAIToolsII \\
+			\textit{\aiUse} \\[10 pt]
+			\declarationAIToolsIII\\[20 pt]
+			Garching bei München, \thesisDateDE \hspace{3 cm} \hrulefill \quad (\thesisAuthor)
+	}};
+
+  \node[anchor = south west, text width = \titlePageWidth, align = left]
+    at ([yshift = 2 cm, xshift = \titlePageLeftMargin] current page.south west)
+    {{\fontfamily{phv}\selectfont%
+      \nameCaChair \ (Prof.\ Dr.-Ing.\ habil.\ Boris Lohmann)\\[2 pt]
+      \nameCaTUM\\[2 pt]
+      Boltzmannstraße 15\\[2 pt]
+      85748 Garching bei München\\[2 pt]
+    }};
+
+
+\end{tikzpicture}
