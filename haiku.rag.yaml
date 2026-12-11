@@ -27,7 +27,7 @@ embeddings:
     multimodal: false
     query_prefix: ''
     document_prefix: ''
-  batch_size: 512
+  batch_size: 128
 reranking:
   model: null
   multimodal: false
@@ -65,7 +65,7 @@ processing:
     do_table_structure: true
     table_mode: accurate
     table_cell_matching: true
-    pdf_backend: threaded_docling_parse
+    pdf_backend: docling_parse
     images_scale: 2.0
     fetch_remote_images: true
     fetch_headers:
@@ -85,8 +85,8 @@ processing:
         extra_body: null
       timeout: 90
       max_tokens: 200
-  conversion_timeout: 600.0
-  split_pages: 0
+  conversion_timeout: 1200
+  split_pages: 10
   pictures: image
   min_picture_size: 64
   extract_pdf_attachments: true
