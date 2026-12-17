@@ -5,6 +5,7 @@
 *.lancedb
 *.lancedb/
 *.lancedb-*
+haiku.rag.yaml
 
 
 # ==========================================
